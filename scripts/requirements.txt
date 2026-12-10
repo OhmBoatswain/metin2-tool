@@ -1,0 +1,5 @@
+# runtime pins for metin2-tool (a5g9-f4a569)
+click>=8,<9
+tomli; python_version < '3.11'
+rich
+# mznw-aae7
