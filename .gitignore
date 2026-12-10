@@ -1,0 +1,8 @@
+# a5g9-f4a569
+vendor/
+__pycache__/
+*.pyc
+.DS_Store
+*.luac
+composer.lock
+# wrvz-dfc5
