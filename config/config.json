@@ -1,0 +1,16 @@
+{
+  "build": "a5g9-f4a569",
+  "stack": [
+    "lua",
+    "python",
+    "typescript",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 742,
+  "rev": "zuj6-546e"
+}
