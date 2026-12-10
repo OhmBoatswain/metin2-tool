@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.ts linguist-language=TypeScript linguist-detectable=true
+# f95n-2217
